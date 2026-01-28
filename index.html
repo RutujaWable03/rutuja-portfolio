@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutuja Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@iconscout/unicons@4.0.8/css/line.min.css">
+</head>
+
+<body>
+    <!---Nav menu-->
+
+    <div class="container">
+        <nav id="header">
+            <div class="nav-logo">
+                <p class="nav-name"><img src="logo1.png" alt=""></p>
+            </div>
+            <div class="nav-menu" id="myNavMenu">
+                <ul class="nav_menu_list">
+                    <li class="nav_list">
+                        <a href="#home" class="nav-link active-link">Home</a>
+                        <div class="circle"></div>
+                    </li>
+                    <li class="nav_list">
+                        <a href="#about" class="nav-link">About</a>
+                        <div class="circle"></div>
+                    </li>
+                    <li class="nav_list">
+                        <a href="#Projects" class="nav-link">Projects</a>
+                        <div class="circle"></div>
+                    </li>
+                    <li class="nav_list">
+                        <a href="#contact" class="nav-link">Contact</a>
+                        <div class="circle"></div>
+                    </li>
+                </ul>
+            </div>
+            <!----Dark mode-->
+            <div class="mode">
+                <div class="moon-sun" id="toggle-switch">
+                    <i class="fa fa-moon" id="moon"></i>
+                    <i class="fa fa-sun" id="sun"></i>
+                </div>
+            </div>
+            <div class="nav-menu-btn">
+                <i class="uil uil-bars" onclick="myMenuFunction()"></i>
+            </div>
+        </nav>
+        <!--Main-->
+        <main class="wrapper">
+            <section class="featured-box" id="home">
+                <div class="featured-text">
+                    <div id="greeting" class="hello">
+                    </div>
+                    <div class="featured-name">
+                        <span>I am a</span>
+                        <span class="typedText"></span>
+                    </div>
+                    <div class="text-info">
+                        <p>My name is Rutuja! I,m web developer</p>
+                    </div>
+                    <div class="text-btn">
+                        <a href="" download>
+                            <button class="btn">Download CV <i class="uil uil-file"></i></button>
+                        </a>
+                    </div>
+                    <div class="social_icons">
+                        <div class="icon_circle"></div>
+                        <a href="https://www.instagram.com/_rutu__1303/" target="_blank">
+                            <div class="icon"><i class="uil uil-instagram"></i></div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rutuja-wable-a38bb032b" target="_blank">
+                            <div class="icon"><i class="uil uil-linkedin-alt"></i></div>
+                        </a>
+                        <a href="https://github.com/RutujaWable03">
+                            <div class="icon"><i class="uil uil-github"></i></div>
+                        </a>
+                        <a href="https://www.facebook.com/share/1B3b2D1XLC/">
+                            <div class="icon"><i class="uil uil-facebook"></i></div>
+                        </a>
+                    </div>
+                </div>
+                <div class="featured-image">
+                    <div class="image">
+                        <img src="dev1.png" alt="">
+                    </div>
+                </div>
+            </section>
+            <!----About section-->
+            <section class="section" id="about">
+                <div class="top-header">
+                    <h1>About me</h1>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <div class="about-info">
+                            <figure class="about-me">
+                                <figcaption>
+                                    <img src="dev.png" alt="" class="profile" />
+                                    <h2>Web developer,</h2>
+                                    <p>Hello! I'm Rutuja Wabale, a passionate web developer with a strong foundation in
+                                        building dynamic,
+                                        responsive, and user-friendly websites. With expertise in front-end and back-end
+                                        technologies, I strive
+                                        to create seamless web experiences that not only look great but also perform
+                                        efficiently. I am
+                                        constantly learning and exploring new tools and frameworks to stay up-to-date
+                                        with industry trends,
+                                        ensuring I can deliver high-quality solutions for my clients. My goal is to
+                                        transform creative ideas
+                                        into functional web solutions that drive results.
+                                    </p>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-box">
+                            <span class="title">HTML</span>
+                            <div class="skill-bar html">
+                                <span class="skill-per">
+                                    <span class="tooltip">75%</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="title">CSS</span>
+                            <div class="skill-bar">
+                                <span class="skill-per css">
+                                    <span class="tooltip">65%</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="title">Java Script</span>
+                            <div class="skill-bar">
+                                <span class="skill-per javascript">
+                                    <span class="tooltip">60%</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="title">Python</span>
+                            <div class="skill-bar">
+                                <span class="skill-per python">
+                                    <span class="tooltip">80%</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="title">Java</span>
+                            <div class="skill-bar">
+                                <span class="skill-per python">
+                                    <span class="tooltip">80%</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!---Project box---->
+            <section class="section" id="Projects">
+                <div class="top-header">
+                    <h1>Projects</h1>
+                </div>
+                <!--filter-->
+                <div class="filters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="web">Web</button>
+                    <button class="filter-btn" data-category="mobile">Mobile</button>
+                    <button class="filter-btn" data-category="uiux">UI/UX</button>
+                </div>
+
+                <!-- Projects List -->
+                <div class="project-list">
+                    <div class="project" data-category="web">
+                        <a href=>Web Project 1</a>
+                    </div>
+                    <div class="project" data-category="web">
+                        <a href=>Web Project 2</a>
+                    </div>
+                    <div class="project" data-category="mobile">
+                        <a href="">Mobile Project 1</a>
+                    </div>
+                    <div class="project" data-category="mobile">
+                        <a href="">Mobile Project 2</a>
+                    </div>
+                    <div class="project" data-category="uiux">
+                        <a href="">UI/UX Project 1</a>
+                    </div>
+                    <div class="project" data-category="uiux">
+                        <a href="">UI/UX Project 2</a>
+                    </div>
+                </div>
+
+            </section>
+
+            <!---contact box---->
+            <section class="section" id="contact">
+                <div class="top-header">
+                    <h1>Let's Work Together</h1>
+                    <span>Do you have a project in your mind, contact me here</span>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <div class="contact-info">
+                            <h2>Find me <i class="uil uil-corner-right-down"></i></h2>
+                            <p><i class="uil uil-envelope"></i>Email:rutujawable03@gmail.com</p>
+                            <p><i class="uil uil-phone"></i>Phone: 9511811126</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <form action="https://formsubmit.co/tembekarakash@gmail.com" method="POST">
+                            <div class="form-control">
+                                <div class="form-inputs">
+                                    <input type="text" name="name" class="input-field" required placeholder="Your Name">
+                                    <input type="email" name="mail" class="input-field" placeholder="Your Email">
+                                </div>
+                                <div class="text-area">
+                                    <input type="text" name="subject" class="input-subject" placeholder="Subject">
+                                    <textarea name="Message" placeholder="Message"></textarea>
+                                    <input type="hidden" name="_captcha" value="false">
+                                </div>
+                                <div class="form-button">
+                                    <button class="btn" type="submit">Submit<i class="uil uil-message"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            <section id="testimonials">
+                <h2>What People Say</h2>
+                <div class="testimonial-container">
+                    <div class="testimonial">
+                        <p>"Amazing work! Highly professional and great attention to detail."</p>
+                        <h4>- Atharva Mengade</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"A fantastic developer who delivers quality work on time!"</p>
+                        <h4>- Chaitanya Shelke</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Highly recommended! The best experience working together."</p>
+                        <h4>- Aditya Wabale</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Outstanding work! The creativity exceeded my expectations."</p>
+                        <h4>- Rutuja Vibhute</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Absolutely fantastic! Delivered the project ahead of time."</p>
+                        <h4>- Shweta Talekar</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"A highly skilled developer. Highly recommended!"</p>
+                        <h4>- Shubham Shinde</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"One of the best experiences I’ve had working with a developer."</p>
+                        <h4>- Pratik Yenare</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Reliable, talented, and extremely professional."</p>
+                        <h4>- Shamal Ambalkar</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Excellent problem-solving skills and a pleasure to work with!"</p>
+                        <h4>- Vaishnavi Wagaskar</h4>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <button id="prevBtn">❮</button>
+                <button id="nextBtn">❯</button>
+            </section>
+        </main>
+        <!---Footer---->
+        <footer>
+            <div class="middle-footer">
+                <ul class="footer-menu">
+                    <li class="footer_menu_list">
+                        <a href="#home">Home</a>
+                    </li>
+                    <li class="footer_menu_list">
+                        <a href="#about">About</a>
+                    </li>
+                    <li class="footer_menu_list">
+                        <a href="#Projects">Projects</a>
+                    </li>
+                    <li class="footer_menu_list">
+                        <a href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-social-icons">
+                <div class=""></div>
+                <div class="icon"><i class="uil uil-instagram"></i></div>
+                <div class="icon"><i class="uil uil-linkedin-alt"></i></div>
+                <div class="icon"><i class="uil uil-github"></i></div>
+                <div class="icon"><i class="uil uil-facebook"></i></div>
+            </div>
+            <div class="bottom-footer">
+                <p>Copyright &copy; <a href="#home" style="text-decoration: none;">Rutuja Wabale</a> - All rights
+                    reserved 2024</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
